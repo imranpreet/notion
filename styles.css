@@ -1,0 +1,437 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  color: #1a1a1a;
+  background: #fff;
+}
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header with gradient background */
+header {
+  background: linear-gradient(90deg,#1e1e2f, #667eea, #1e1e2f);
+  border-bottom: 1px solid #ccc;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+/* Logo styles */
+.logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  padding: 1rem 1.2rem;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #fbcfe8; /* soft pink hover effect */
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Auth buttons container */
+.auth-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Login text link */
+.login {
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.login:hover {
+  color: #ddd;
+}
+
+/* Button styles */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+.black-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+.black-btn:hover {
+  background-color: #222;
+}
+
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.black-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+.blue-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.gray-btn {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px; /* or 100vh */
+  text-align: center;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+@keyframes shadowPulse {
+  0%, 100% {
+    text-shadow:
+      2px 2px 4px rgba(0, 0, 0, 0.3),
+      0 0 10px rgba(0, 0, 0, 0.2);
+  }
+  50% {
+    text-shadow:
+      4px 4px 8px rgba(0, 0, 0, 0.6),
+      0 0 20px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.hero h1 {
+  color: #000000;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 1px;
+  max-width: 600px;
+  margin: 0;
+  animation: shadowPulse 3s ease-in-out infinite;
+}
+
+
+.hero {
+  padding: 40px;
+  max-width: 700px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.hero p {
+  position: relative;      /* For positioning tooltip */
+  font-weight: 600;        /* Bold */
+  font-size: 1.2rem;
+  color: #222;
+  margin-top: 1rem;
+  cursor: help;            /* Shows help cursor on hover */
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tooltip text - hidden initially */
+.hero p .tooltip-text {
+  visibility: hidden;
+  opacity: 0;
+  width: 280px;
+  background-color: black;
+  color: white;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 5px;
+
+  /* Position tooltip to the right of paragraph */
+  position: absolute;
+  top: 50%;               /* vertically center */
+  left: 105%;             /* just to the right, with some gap */
+  transform: translateY(-50%);  /* vertically center tooltip */
+
+  /* Smooth fade-in */
+  transition: opacity 0.3s ease;
+  z-index: 100;
+  pointer-events: none;
+}
+
+/* Show tooltip on hover */
+.hero p:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.hero-buttons {
+  position: relative;
+  top: -20px; /* moves buttons 20px up */
+}
+
+
+/* Logos Section */
+.trusted-logos {
+  background: linear-gradient(90deg,#1e1e2f); /* sky blue to dark navy */
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white /* make text visible on dark bg */
+}
+
+
+.trusted-logos p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.trusted-logos .logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px; /* space between logos */
+  max-width: 900px;
+  margin: auto;
+}
+
+.trusted-logos .logos span {
+  background-color: #fff;
+  padding: 12px 25px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #222;
+  cursor: default;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+  min-width: 110px;
+  text-align: center;
+}
+
+.trusted-logos .logos span:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+  color: #0070f3; /* subtle accent color */
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .trusted-logos .logos {
+    gap: 20px;
+  }
+
+  .trusted-logos .logos span {
+    min-width: 90px;
+    font-size: 1rem;
+    padding: 10px 18px;
+  }
+}
+
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  padding: 4rem 2rem;
+}
+
+.feature {
+  width: 320px; /* box ki width badha di */
+  padding: 2rem; /* andar ka spacing bhi badha diya */
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* halka shadow effect */
+  transition: transform 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-5px); /* hover par thoda upar uth jaye */
+}
+
+.feature.red {
+  background: linear-gradient(135deg, #ff6b6b, #f06595); /* naya red-pink gradient */
+}
+
+.feature.blue {
+  background: linear-gradient(135deg, #4dabf7, #339af0); /* naya blue gradient */
+}
+
+.feature h3 {
+  font-size: 1.8rem; /* heading badi */
+  margin-bottom: 1rem;
+}
+
+.feature p {
+  font-size: 1.1rem; /* paragraph bhi bada */
+}
+.feature {
+  width: 300px; /* increased size */
+  padding: 2rem;
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 1rem auto; /* centers it and adds spacing below */
+}
+
+
+
+/* Optional: new color scheme */
+.feature.red {
+  background-color: #ff6b6b; /* deeper red */
+}
+
+.feature.blue {
+  background-color: #4a90e2; /* deeper blue */
+}
+
+
+
+footer {
+  background: #1e1e2f; /* Dark purple/blue */
+  color: #f3f3f3;
+  padding: 3rem 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column h4 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #ffffff;
+  border-bottom: 2px solid #764ba2;
+  padding-bottom: 0.3rem;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 0.6rem 0;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #fbcfe8; /* Soft pink on hover */
+}
+
+hr {
+  margin: 2rem auto 1rem;
+  border: 0;
+  height: 1px;
+  background: #444;
+  width: 90%;
+}
+
+footer p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+.footer-column.language-select {
+  margin-top: -20px; /* Move it upward */
+}
+
+.language-select {
+  margin-top: -20px; /* or adjust as needed */
+}
+
+
